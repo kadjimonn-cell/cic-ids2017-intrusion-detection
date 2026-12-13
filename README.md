@@ -3,7 +3,7 @@ Research notebook by Adjimon Kouatonou, Mercy University.
 A reduced XGBoost model with 62 features reaches F1 99.36% and 99.986% accuracy distinguishing benign traffic from Bot traffic in the Friday morning capture of CIC-IDS2017.
 Full paper on LinkedIn: https://www.linkedin.com/pulse/machine-learning-cybersecurity-intrusion-detection-adjimon-kouatonou--uhgkc/
 
-🇺🇸 Permanent record (DOI): https://doi.org/10.5281/zenodo.25058933 🇺🇸
+🇺🇸 Permanent record (DOI): https://doi.org/10.5281/zenodo.25167445 🇺🇸
 
 ## Paper No. 02 record
 
@@ -15,4 +15,4 @@ Run variation disclosure (December 13, 2026): a later Colab rerun produced a neu
 
 Data provenance: the notebook downloads a Hugging Face mirror (c01dsnap/CIC-IDS2017) of the CIC-IDS2017 dataset originally released by the Canadian Institute for Cybersecurity at the University of New Brunswick.
 
-Links: DOI https://doi.org/10.5281/zenodo.25058933 | Colab https://colab.research.google.com/drive/1a9VlUck6mYucYQbB33XxXPOBbxTMxMqy | LinkedIn https://www.linkedin.com/pulse/machine-learning-cybersecurity-intrusion-detection-adjimon-kouatonou--uhgkc/ | Medium https://medium.com/@adjimonkouatonou/machine-learning-for-cybersecurity-intrusion-detection-with-xgboost-on-the-cic-ids2017-dataset-014511af37b2 | ResearchGate https://www.researchgate.net/publication/419057906_Machine_Learning-Based_Cybersecurity_Intrusion_Detection
+Links: DOI https://doi.org/10.5281/zenodo.25167445 | Colab https://colab.research.google.com/drive/1a9VlUck6mYucYQbB33XxXPOBbxTMxMqy | LinkedIn https://www.linkedin.com/pulse/machine-learning-cybersecurity-intrusion-detection-adjimon-kouatonou--uhgkc/ | Medium https://medium.com/@adjimonkouatonou/machine-learning-for-cybersecurity-intrusion-detection-with-xgboost-on-the-cic-ids2017-dataset-014511af37b2 | ResearchGate https://www.researchgate.net/publication/419057906_Machine_Learning-Based_Cybersecurity_Intrusion_Detection
