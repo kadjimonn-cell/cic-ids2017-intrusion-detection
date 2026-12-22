@@ -6,11 +6,11 @@ authors:
   - family-names: Kouatonou
     given-names: Adjimon
     orcid: "https://orcid.org/0009-0005-5500-4919"
-doi: "10.5281/zenodo.25167445"
+doi: "10.5281/zenodo.25428061"
 date-released: "2026-11-30"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/kadjimonn-cell/cic-ids2017-intrusion-detection"
-url: "https://doi.org/10.5281/zenodo.25167445"
+url: "https://doi.org/10.5281/zenodo.25428061"
 keywords:
   - XGBoost
   - intrusion detection
